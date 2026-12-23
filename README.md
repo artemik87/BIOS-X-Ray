@@ -1,3 +1,7 @@
+<img width="1365" height="684" alt="Снимок экрана 2026-12-23 121157" src="https://github.com/user-attachments/assets/04b77bf7-35f4-437a-9d93-c2bb198af8ab" />
+<img width="1365" height="689" alt="Снимок экрана 2026-12-23 121206" src="https://github.com/user-attachments/assets/1054c5f0-0ab3-4745-a25e-e7469907cbb5" />
+<img width="1360" height="689" alt="Снимок экрана 2026-12-23 121715" src="https://github.com/user-attachments/assets/c15188e3-27df-41ec-86be-b803640de4cc" />
+<img width="1365" height="689" alt="Снимок экрана 2026-12-23 121724" src="https://github.com/user-attachments/assets/c5221b84-f6b6-4131-882f-e88eb243fa6d" />
 EN
 
 BIOS X-Ray is a lightweight, standalone visual firmware inspector for Windows that extracts and renders interactive setup menus directly from raw .rom, .bin, .cap, .fd, .bio, and .wph BIOS images — without flashing hardware or booting heavy virtual machines.
